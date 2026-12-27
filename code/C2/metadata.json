@@ -1,0 +1,107 @@
+{
+  "config": "C2_instantid_costume",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "method": "InstantID (InstantX/InstantID, pipeline diffusers communautaire)",
+  "ip_scale": 0.8,
+  "controlnet_scale": 0.8,
+  "reference": "reference_visage_recadre.png",
+  "steps": 30,
+  "guidance": 5.0,
+  "size": [
+    1344,
+    768
+  ],
+  "negative": "cartoon, illustration, painting, text, watermark, logo, deformed, extra fingers, blurry, hat, beanie, headband, scarf, hood, different clothes",
+  "style": "cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail",
+  "shot_layout": {
+    "wide shot": [
+      0.045,
+      0.62,
+      0.4
+    ],
+    "medium shot": [
+      0.11,
+      0.4,
+      0.42
+    ],
+    "close-up": [
+      0.22,
+      0.5,
+      0.46
+    ]
+  },
+  "frames": [
+    {
+      "file": "frame1_seed0.png",
+      "frame": 1,
+      "seed": 0,
+      "prompt": "wide shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, standing small on a sidewalk beside two huge suitcases, cars passing on the wet road, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame1_seed1.png",
+      "frame": 1,
+      "seed": 1,
+      "prompt": "wide shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, standing small on a sidewalk beside two huge suitcases, cars passing on the wet road, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame2_seed0.png",
+      "frame": 2,
+      "seed": 0,
+      "prompt": "medium shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, shivering, visible breath steam coming from his mouth, hugging himself against the cold, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame2_seed1.png",
+      "frame": 2,
+      "seed": 1,
+      "prompt": "medium shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, shivering, visible breath steam coming from his mouth, hugging himself against the cold, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame3_seed0.png",
+      "frame": 3,
+      "seed": 0,
+      "prompt": "close-up, close-up of Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, looking down at his phone, numb fingers struggling to tap the screen, breath steam, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame3_seed1.png",
+      "frame": 3,
+      "seed": 1,
+      "prompt": "close-up, close-up of Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, looking down at his phone, numb fingers struggling to tap the screen, breath steam, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame4_seed0.png",
+      "frame": 4,
+      "seed": 0,
+      "prompt": "medium shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, turning sharply around as a heavy gloved hand rests on his left shoulder, startled, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame4_seed1.png",
+      "frame": 4,
+      "seed": 1,
+      "prompt": "medium shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, turning sharply around as a heavy gloved hand rests on his left shoulder, startled, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame5_seed0.png",
+      "frame": 5,
+      "seed": 0,
+      "prompt": "close-up, close-up of Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, face caught between relief and irritation, cold cheeks, breath steam, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame5_seed1.png",
+      "frame": 5,
+      "seed": 1,
+      "prompt": "close-up, close-up of Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, face caught between relief and irritation, cold cheeks, breath steam, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame6_seed0.png",
+      "frame": 6,
+      "seed": 0,
+      "prompt": "medium shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, walking toward a fenced residential complex gate, a faint tired smile, carrying a suitcase, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    },
+    {
+      "file": "frame6_seed1.png",
+      "frame": 6,
+      "seed": 1,
+      "prompt": "medium shot, Alex, a 20-year-old young man, short black hair, bare head, thin black wool overcoat over a beige sweater, walking toward a fenced residential complex gate, a faint tired smile, carrying a suitcase, cinematic film still, 35mm, shallow depth of field, moody dusk lighting, wet asphalt reflections, Moscow boulevard in winter, realistic, high detail"
+    }
+  ]
+}
